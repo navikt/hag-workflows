@@ -50,7 +50,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: nais/setup@v1.0.3
+      - uses: nais/setup@v1.0.4
         with:
           team: helsearbeidsgiver
 
